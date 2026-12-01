@@ -1,0 +1,19 @@
+{
+ "jasmina": {
+  "name": "jasmina",
+  "salt": "f697181d24a1e510",
+  "hash": "8687ff427189fc9e3f034e58f84930e352755879e39a162acb6d7ad0dce4bd96",
+  "created": 1796121402020,
+  "blocked": false,
+  "coins": 260,
+  "stats": {
+   "plays": 4,
+   "wins": 1,
+   "deaths": 0,
+   "cards": 4,
+   "kills": 5
+  },
+  "pending": 0,
+  "lastSeen": 1796121402020
+ }
+}

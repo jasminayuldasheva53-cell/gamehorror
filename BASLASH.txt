@@ -1,0 +1,48 @@
+DARK HUB MULTIPLAYER — ISHGA TUSHIRISH (qadam-baqadam)
+=====================================================
+
+Papkada uchta fayl bor:
+  server.js   — server (Node.js bilan ishlaydi)
+  index.html  — sayt va oʻyinlar (server shuni beradi)
+  BASLASH.txt — shu yoʻriqnoma
+
+1-QADAM. Node.js oʻrnating (bir marta, bepul)
+  - https://nodejs.org saytiga kiring, "LTS" versiyasini yuklab oʻrnating.
+  - Tekshirish: terminal (Windows: "cmd" yoki "PowerShell") ochib yozing:  node -v
+    Versiya raqami chiqsa (masalan v20.11.0), hammasi joyida.
+
+2-QADAM. Fayllarni bir papkaga qoʻying
+  - server.js va index.html bir papkada turishi SHART.
+
+3-QADAM. Serverni ishga tushiring
+  - Terminalda shu papkaga oʻting:  cd papka/yoʻli
+  - Yozing:  node server.js
+  - Birinchi ishga tushishda ekranda ADMIN PAROLI chiqadi. U faqat bir marta koʻrsatiladi,
+    uni yozib oling. (Oʻzingiz belgilash uchun:  ADMIN_PASSWORD=sizning_parol node server.js)
+  - Ekranda manzillar chiqadi:
+      Kompyuteringizda:  http://localhost:3000
+      Doʻstlar uchun:    http://192.168.x.x:3000   (siz bilan bir Wi-Fi/tarmoqdagilar uchun)
+
+4-QADAM. Oʻynash
+  - Brauzerda http://localhost:3000 ni oching (MUHIM: index.html ni ikki marta bosib ochmang,
+    faqat shu manzil orqali oching).
+  - Yuqoridagi "Onlayn" tugmasi: ro'yxatdan o'ting, "Xona va chat" boʻlimida "Xona yaratish".
+  - 4 harfli XONA KODINI doʻstlarga ayting. Ular oʻz kompyuterlarida
+    http://SIZNING_IP:3000 ni ochib, ro'yxatdan o'tadi va "Kod bilan kirish" ni bosadi.
+  - Xona egasi "Oʻyinni boshlash" ni bosadi: hamma bir xil Granny uyiga tushadi.
+
+ADMIN
+  - "Onlayn" -> "Admin" boʻlimi -> terminalda koʻrsatilgan admin paroli.
+  - Koʻrasiz: kim onlayn, qaysi oʻyinda, coin. Bloklash, +100 coin, serverdan chiqarish mumkin.
+
+DOʻSTLAR INTERNET ORQALI (boshqa uydan) ULANISHI
+  - Bir tarmoqda boʻlmasangiz, kompyuteringizdagi 3000-portni internetga ochish kerak.
+  - Eng oson yoʻl: "cloudflared" yoki "ngrok" kabi bepul tunnel dasturi
+    (masalan:  ngrok http 3000  — u https://... manzil beradi, shuni doʻstlarga yuboring).
+  - Tunnel manzilini faqat ishongan odamlarga bering.
+
+MUHIM
+  - Hisoblar va parollar "data" papkasida saqlanadi (parollar shifrlangan).
+  - Server toʻxtasa, oʻyinlar uziladi. Toʻxtatish: terminalda Ctrl+C.
+  - Doʻstlar bilan faqat GRANNY jamoaviy ishlaydi. Qolgan oʻyinlar yakka.
+  - Coinlar mijoz tomondan hisoblanadi (xavfsiz emas): oʻrtoqlar orasida oʻynash uchun moʻljallangan.
